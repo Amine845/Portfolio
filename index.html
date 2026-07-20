@@ -2,12 +2,15 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amine El Gandouz - Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 
 <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
     <img class="image-gradient" src="gradient.png" alt="gradient">
     <div class="layer-blur"></div>
 
@@ -31,7 +34,7 @@
                      data-aos-delay="300"
                      data-aos-offset="0"
                      data-aos-duration="1500"
-                     class="tag">Introduction &wedbar;</div>
+                     class="tag">Introduction</div>
             </div>
             <h1 data-aos="fade-zoom-in"
             data-aos-easing="ease-in-back"
@@ -43,8 +46,8 @@
                data-aos-easing="ease-in-back"
                data-aos-delay="300"
                data-aos-offset="0"
-               data-aos-duration="2500" class="description"> Étudiant informatique actuellement en Licence Informatique à l'Université Avignon - CERI. <br>
-                À la recherche d'un stage en informatique 
+               data-aos-duration="2500" class="description"> Étudiant en informatique actuellement en Master Intélligence Artificielle à l'Université Avignon - CERI. <br>
+                <span class="single-line-text">À la recherche d'une alternance en tant qu'Ingénieur Data & IA.</span>
             </p>
 
             <div data-aos="fade-zoom-in"
@@ -52,7 +55,7 @@
                  data-aos-delay="300"
                  data-aos-offset="0"
                  data-aos-duration="3000" class="buttons">
-                 <a href="Lettre de motivation.pdf" target="_blank" class="btn-get-started">Lettre de motivation &gt;</a>
+                 <a href="LDM Alternance.pdf" target="_blank" class="btn-get-started">Lettre de motivation &gt;</a>
                 
                 <a href="CV_EL_GANDOUZ_Amine.pdf" target="_blank" class="btn-signing-main"> CV &gt;</a>
                 
@@ -70,16 +73,28 @@
         <h2 class="section-title" data-aos="fade-up">Mes Projets</h2>
         <div class="projects-grid">
             
+            <!-- NOUVEAU PROJET : Stage Deep Learning -->
             <div class="project-card" data-aos="fade-up" data-aos-duration="1000">
-                <h3>Ingénieurie logicielle - StreamSquad</h3>
-                <p class="project-desc">Plateforme de visionnage vidéo synchronisé en temps réel avec système de salons et chat instantané. Gestion complète des utilisateurs, playlists partagées et modération.</p>
-                <p class="project-tech">Tech: PHP, PostgreSQL, YouTube API, JS</p>
+                <h3>Stage IA - Classification Audio</h3>
+                <p class="project-desc">Développement et entraînement d'un modèle de Deep Learning (Audio Spectrogram Transformer) pour classifier 10 types de sons. Création du pipeline de traitement de données, optimisation de la mémoire GPU et atteinte d'une exactitude de 92,5%.</p>
+                <p class="project-tech">Tech: Python, PyTorch, Hugging Face, Colab</p>
                 <div class="project-links">
-                    <a href="https://github.com/Amine845/Projet-IL.git" class="btn-project-link">Voir détails ></a>
+                    <a href="https://colab.research.google.com/drive/11nrtA3e-6NGuzYHkZuVTv0f3RIcy5r8r#scrollTo=B6uIjMbLyeK9" target="_blank" class="btn-project-link">Voir le code ></a>
+                    <a href="UE_ELGANDOUZ_Amine_rapport (1).pdf" target="_blank" class="btn-project-link" style="margin-left: 10px;">Lire le rapport ></a>
                 </div>
             </div>
 
+            <!-- ANCIENS PROJETS (Avec animation décalée) -->
             <div class="project-card" data-aos="fade-up" data-aos-duration="1300">
+                <h3>Ingénierie logicielle - StreamSquad</h3>
+                <p class="project-desc">Plateforme de visionnage vidéo synchronisé en temps réel avec système de salons et chat instantané. Gestion complète des utilisateurs, playlists partagées et modération.</p>
+                <p class="project-tech">Tech: PHP, PostgreSQL, YouTube API, JS</p>
+                <div class="project-links">
+                    <a href="https://github.com/Amine845/Projet-IL.git" class="btn-project-link">Voir le code ></a>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-duration="1600">
                 <h3>Gestionnaire Batch Linux</h3>
                 <p class="project-desc">Programme système en C permettant l'exécution concurrente de commandes avec limitation de charge. Manipulation avancée des appels systèmes (fork, exec, waitpid).</p>
                 <p class="project-tech">Tech: C, Linux Syscalls, Algorithmique</p>
@@ -88,12 +103,12 @@
                 </div>
             </div>
 
-            <div class="project-card" data-aos="fade-up" data-aos-duration="1600">
+            <div class="project-card" data-aos="fade-up" data-aos-duration="1900">
                 <h3>Architecture Web</h3>
                 <p class="project-desc">Création d'un site internet de réservations de voyages style blablacar.com via le framework Yii</p>
                 <p class="project-tech">Tech: HTML, PHP, PostgreSQL, ActiveRecords</p>
                 <div class="project-links">
-                    <a href="#" class="btn-project-link">Voir config ></a>
+                    <a href="https://github.com/Amine845/Serveur-web-Yii-L3" class="btn-project-link">Voir le code ></a>
                 </div>
             </div>
 
@@ -106,21 +121,22 @@
         <div class="about-container" data-aos="fade-up" data-aos-duration="1000">
             <div class="about-text">
                 <p>
-                    Actuellement étudiant en <strong>troisième année de Licence Informatique</strong>, je combine des bases solides en algorithmique avec une pratique concrète du développement.
+                    Admis en Master Intelligence Artificielle à la suite de ma Licence en Informatique, je combine de solides bases en développement avec une spécialisation croissante en Machine Learning et traitement de données.
                 </p>
                 <p>
-                    Au cours de ma formation, j'ai acquis une maîtrise des langages <strong>Python</strong> et <strong>C++</strong>, ainsi qu'une expertise en gestion de <strong>bases de données</strong>. Curieux et motivé, j'ai pu renforcer ces compétences à travers divers projets académiques, développant ainsi mon sens du travail collaboratif et de la résolution de problèmes.
+                    Au cours de mon cursus et de mon récent stage, j'ai consolidé ma maîtrise de Python et C++, tout en plongeant au cœur de l'écosystème Deep Learning. J'ai notamment pu concevoir et entraîner une architecture Transformer pour de la classification audio avec PyTorch, me confrontant ainsi aux réalités de l'optimisation matérielle et de l'évaluation rigoureuse des modèles.
                 </p>
                 <p class="looking-for">
-                    <strong>Objectif actuel :</strong> Je suis à la recherche d'un <strong>stage de fin d'études de 4 semaines</strong> à partir du <strong>18 mai 2026</strong> pour valider ma licence et découvrir le monde professionnel.
+                    Objectif actuel : Je suis à la recherche d'une alternance de 2 ans en tant qu'Ingénieur Data & IA pour ma rentrée en Master. Curieux et motivé, je souhaite m'investir au sein d'une équipe technique pour approfondir mes compétences pratiques et contribuer au développement de vos projets.
                 </p>
                 
                 <div class="skills-tags">
-                    <span>Python</span>
-                    <span>C++</span>
+                    <span>Python & C++</span>
+                    <span>PyTorch & Hugging Face</span>
+                    <span>Deep Learning / Transformers</span>
                     <span>SQL / Bases de données</span>
-                    <span>Algorithmique</span>
-                    <span>Travail Collaboratif</span>
+                    <span>Traitement Audio</span>
+                    <span>Git & Linux</span>
                 </div>
             </div>
         </div>
@@ -131,13 +147,13 @@
         
         <div class="contact-container" data-aos="fade-up" data-aos-duration="1000">
             <p class="contact-intro">
-                Je suis actuellement à l'écoute d'opportunités pour des stages. 
+                Je suis actuellement à l'écoute d'opportunités. 
                 N'hésitez pas à me contacter !
             </p>
             
             <div class="contact-buttons">
                 <a class="btn-contact email">
-                    mail : amineelgandouz@gmail.com
+                    amineelgandouz@gmail.com
                 </a>
                 
                 <a href="https://www.linkedin.com/in/amine-el-gandouz-639925294/" target="_blank" class="btn-contact linkedin">
@@ -162,15 +178,58 @@
         });
 
         const parallaxElement = document.querySelector('.image-gradient');
+        const blurElement = document.querySelector('.layer-blur');
 
         const updateParallax = () => {
-            if (!parallaxElement) return;
-            const offset = window.scrollY * 0.14;
-            parallaxElement.style.transform = `translate3d(0, ${offset}px, 0)`;
+            const scrollY = window.scrollY || window.pageYOffset;
+
+            // Inverser le mouvement : quand on descend (scrollY positif), on translate le fond vers le haut
+            if (parallaxElement) {
+                parallaxElement.style.transform = `translate3d(0, ${-scrollY * 0.14}px, 0)`;
+            }
+
+            // La bulle suit également de façon inverse mais plus subtile pour renforcer la profondeur
+            if (blurElement) {
+                blurElement.style.transform = `translate3d(0, ${-scrollY * 0.08}px, 0)`;
+            }
         };
 
         window.addEventListener('scroll', updateParallax, { passive: true });
         updateParallax();
+    </script>
+    <script>
+        // Custom cursor with trailing outline
+        (function(){
+            const cursorDot = document.querySelector('.cursor-dot');
+            const cursorOutline = document.querySelector('.cursor-outline');
+
+            // Disable on touch devices
+            if(!cursorDot || !cursorOutline || 'ontouchstart' in window) return;
+
+            let mouseX = 0, mouseY = 0;
+            let outlineX = 0, outlineY = 0;
+
+            document.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+
+                // point central suit instantanément
+                cursorDot.style.left = mouseX + 'px';
+                cursorDot.style.top = mouseY + 'px';
+            });
+
+            function animate() {
+                outlineX += (mouseX - outlineX) * 0.1;
+                outlineY += (mouseY - outlineY) * 0.1;
+
+                cursorOutline.style.left = outlineX + 'px';
+                cursorOutline.style.top = outlineY + 'px';
+
+                requestAnimationFrame(animate);
+            }
+
+            animate();
+        })();
     </script>
 </body>
 </html>
